@@ -1,0 +1,44 @@
+# Environment 01_replikasi.ipynb (Minggu 1 - replikasi baseline)
+# Python 3.8.x. Versi library utama sama dengan environment kode repo penulis
+# (Nfissi et al., 2024; https://github.com/alaaNfissi/Unveiling-Hidden-Factors-Explainable-AI-for-Feature-Boosting-in-Speech-Emotion-Recognition).
+#
+# Pemasangan (lokal):
+#   uv venv --python 3.8 .venv-replikasi
+#   uv pip install --python .venv-replikasi -r requirements.txt
+# Di Kaggle, sel "Setup Environment" di notebook memasang versi yang sama secara otomatis.
+
+# --- komputasi numerik ---
+numpy==1.19.5
+scipy==1.5.4
+pandas==1.3.5
+
+# --- machine learning ---
+scikit-learn==0.23.2
+lightgbm==3.3.2
+joblib==1.0.1
+threadpoolctl==3.5.0
+
+# --- explainable AI ---
+shap==0.40.0
+slicer==0.0.7
+numba==0.53.0
+llvmlite==0.36.0
+
+# --- pengolahan sinyal suara ---
+librosa==0.9.1
+resampy==0.4.3
+soundfile==0.13.1
+audioread==3.0.1
+praat-parselmouth==0.4.7
+
+# --- visualisasi ---
+matplotlib==3.5.3
+seaborn==0.11.2
+
+# --- utilitas & Jupyter ---
+tqdm==4.70.1
+ipykernel==6.29.5
+packaging==24.2
+python-dateutil==2.9.0.post0
+pytz==2026.5
+tzdata==2026.5

@@ -1,0 +1,7 @@
+kode,pendekatan,kategori,representasi,model,hyperparameter,pelatihan
+M0a,Paper: fitur awal (tanpa boosting),referensi,"90 fitur handcrafted (Praat + librosa, 01_replikasi)",Extra Trees,"n_estimators ∈ {100, 300}; max_features ∈ {sqrt, log2}",5-fold CV → refit
+M0b,Paper: feature boosting (metode paper),referensi,90 fitur → VRC (23 kombinasi × 10 fitur) → PCA 2 PC/kombinasi = 46 fitur,QDA,"reg_param ∈ {0; 0,01; 0,1}",5-fold CV (VRC + PCA di-fit ulang per fold) → refit
+P1,eGeMAPS + SVM,fitur,"88 fitur eGeMAPSv02 (openSMILE, functionals per file)",SVM kernel RBF,"C ∈ {1, 10, 100}; γ ∈ {scale, 0,01, 0,001}",5-fold CV → refit
+P2,CNN log-Mel,arsitektur,"log-Mel 64 band × 301 frame (16 kHz, window 25 ms, hop 10 ms, 50–8000 Hz)","CNN 2D: 4 × [Conv 3×3 → BN → ReLU → MaxPool], kanal 16-32-64-128, GAP, dropout 0,3","tetap: Adam lr 1e-3, weight decay 1e-4, batch 32, ≤ 40 epoch",train; early stopping UAR validation (patience 8); SpecAugment
+P3,wav2vec 2.0 + Logistic Regression,fitur pretrained,"wav2vec2-base (beku), rata-rata waktu per layer → 768-d",Logistic Regression,"layer ∈ {3, 6, 9, 12}; C ∈ {0,01; 0,1; 1}",5-fold CV → refit
+P4 (+SN),Normalisasi per speaker,optimasi,"z-score setiap fitur per penutur (statistik semua file penutur itu, tanpa label)","sama dengan metode asal (M0b, P1, P3)",sama dengan metode asal,sama dengan metode asal

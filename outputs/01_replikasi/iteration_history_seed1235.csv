@@ -1,0 +1,2 @@
+iterasi,n_fitur,m,n_lolos,q_kombinasi,n_pc,n_pc_relevan,alpha,model,cv_acc,val_acc,shap,n_fitur_berikut,detik
+1,90,900,162,23,46,39,45.5168428846249,qda,0.9915178571428571,0.9821428571428571,KernelExplainer,59,164.0930576324463

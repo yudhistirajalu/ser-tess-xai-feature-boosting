@@ -1,0 +1,52 @@
+{
+ "p3_wav2vec2_lr": {
+  "metode": "P3",
+  "layer": 3,
+  "C": 0.1,
+  "cv_uar_seluruh_data": 1.0,
+  "speaker_norm": false,
+  "w2v_model": "facebook/wav2vec2-base",
+  "sampling_rate": 16000,
+  "n_latih": 2800,
+  "labels": [
+   "angry",
+   "disgust",
+   "fear",
+   "happy",
+   "neutral",
+   "sad",
+   "surprise"
+  ],
+  "evaluasi_protokol_A_uar": 99.96,
+  "evaluasi_protokol_B_uar": 64.04,
+  "catatan": "Skor evaluasi berasal dari Bagian 8 (model per fold); model ini dilatih ulang pada seluruh data."
+ },
+ "p3sn_wav2vec2_lr": {
+  "metode": "P3+SN",
+  "layer": 3,
+  "C": 0.01,
+  "cv_uar_seluruh_data": 1.0,
+  "speaker_norm": true,
+  "w2v_model": "facebook/wav2vec2-base",
+  "sampling_rate": 16000,
+  "n_latih": 2800,
+  "labels": [
+   "angry",
+   "disgust",
+   "fear",
+   "happy",
+   "neutral",
+   "sad",
+   "surprise"
+  ],
+  "evaluasi_protokol_A_uar": 100.0,
+  "evaluasi_protokol_B_uar": 66.64,
+  "catatan": "Skor evaluasi berasal dari Bagian 8 (model per fold); model ini dilatih ulang pada seluruh data."
+ },
+ "versi": {
+  "python": "3.11.7",
+  "numpy": "1.26.4",
+  "scikit_learn": "1.5.2",
+  "torch": "2.5.1+cpu"
+ }
+}

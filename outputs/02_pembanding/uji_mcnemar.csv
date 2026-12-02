@@ -1,0 +1,15 @@
+protokol,metode,n_test,benar_hanya_metode,benar_hanya_M0b,p_value,kesimpulan
+A,M0a,840,3,1,0.625,tidak berbeda signifikan
+A,M0b+SN,840,2,2,1.0,tidak berbeda signifikan
+A,P1,840,4,13,0.049041748046875,lebih buruk
+A,P1+SN,840,3,15,0.007537841796875,lebih buruk
+A,P2,840,4,5,1.0,tidak berbeda signifikan
+A,P3,840,4,0,0.125,tidak berbeda signifikan
+A,P3+SN,840,4,0,0.125,tidak berbeda signifikan
+B,M0a,2800,274,325,0.04096852224589334,lebih buruk
+B,M0b+SN,2800,618,169,7.178967510630404e-61,lebih baik
+B,P1,2800,280,812,1.4995778039892804e-60,lebih buruk
+B,P1+SN,2800,557,316,2.96901298391102e-16,lebih baik
+B,P2,2800,561,570,0.8119866900036319,tidak berbeda signifikan
+B,P3,2800,905,304,1.1166372252021301e-69,lebih baik
+B,P3+SN,2800,845,168,4.1447185630732944e-109,lebih baik

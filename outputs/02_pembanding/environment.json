@@ -1,0 +1,19 @@
+{
+ "run": "lokal",
+ "platform": "Windows-10-10.0.26200-SP0",
+ "cpu": "12th Gen Intel(R) Core(TM) i5-1235U",
+ "cpu_logical": 12,
+ "torch_threads": 10,
+ "ram_gb": 15.7,
+ "gpu": "tidak dipakai (semua model berjalan di CPU)",
+ "python": "3.11.7",
+ "library": {
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.5.2",
+  "torch": "2.5.1+cpu",
+  "transformers": "4.46.3",
+  "librosa": "0.10.2.post1",
+  "opensmile": "2.5.0"
+ }
+}

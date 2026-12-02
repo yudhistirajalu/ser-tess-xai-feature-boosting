@@ -1,0 +1,17 @@
+protokol,metode,nama,n_fold,UAR,UAR_sd,UAR_ci95,F1,F1_sd,Akurasi,train_detik_median,infer_ms
+A,M0a,Paper: 90 fitur + ET (tanpa boosting),10,99.57,0.41,0.29,99.57,0.41,99.57,6.71,0.07
+A,M0b,Paper: VRC + PCA + QDA (baseline),10,99.25,0.52,0.37,99.25,0.52,99.25,10.04,0.02
+A,M0b+SN,Paper + normalisasi per speaker,10,99.29,0.41,0.3,99.28,0.41,99.29,9.44,0.02
+A,P1,eGeMAPS + SVM,10,98.82,0.72,0.51,98.82,0.72,98.82,2.94,0.1
+A,P1+SN,eGeMAPS + SVM + normalisasi per speaker,10,98.36,0.89,0.64,98.36,0.89,98.36,3.25,0.14
+A,P2,CNN log-Mel,10,99.61,0.43,0.31,99.61,0.43,99.61,419.29,3.16
+A,P3,wav2vec 2.0 + LR,10,99.96,0.11,0.08,99.96,0.11,99.96,19.55,0.12
+A,P3+SN,wav2vec 2.0 + LR + normalisasi per speaker,10,100.0,0.0,0.0,100.0,0.0,100.0,10.42,0.09
+B,M0a,Paper: 90 fitur + ET (tanpa boosting),10,42.36,6.72,4.81,34.06,6.54,42.36,2.97,0.04
+B,M0b,Paper: VRC + PCA + QDA (baseline),10,39.21,12.92,9.24,30.79,11.53,39.21,6.0,0.02
+B,M0b+SN,Paper + normalisasi per speaker,10,54.96,8.84,6.32,53.0,7.67,54.96,6.03,0.02
+B,P1,eGeMAPS + SVM,10,23.86,2.43,1.74,16.2,1.33,23.86,0.54,0.08
+B,P1+SN,eGeMAPS + SVM + normalisasi per speaker,10,51.39,3.07,2.2,50.96,2.66,51.39,0.74,0.08
+B,P2,CNN log-Mel,10,47.11,7.02,5.02,39.79,7.63,47.11,160.07,3.46
+B,P3,wav2vec 2.0 + LR,10,64.04,1.55,1.11,58.16,1.42,64.04,4.45,0.04
+B,P3+SN,wav2vec 2.0 + LR + normalisasi per speaker,10,66.64,5.02,3.59,63.64,5.09,66.64,4.45,0.04

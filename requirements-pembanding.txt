@@ -1,0 +1,37 @@
+# Environment 02_pembanding.ipynb (Minggu 2 - metode pembanding)
+# Python 3.11.x. Terpisah dari requirements.txt (Python 3.8) karena PyTorch, transformers, dan openSMILE
+# membutuhkan numpy/pandas yang lebih baru daripada versi repo penulis.
+#
+# Pemasangan (lokal):
+#   uv venv --python 3.11 .venv-pembanding
+#   uv pip install --python .venv-pembanding -r requirements-pembanding.txt
+# Di Windows, torch dari PyPI adalah build CPU. Di Linux, build CPU yang lebih kecil:
+#   uv pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+# Di Kaggle cukup: pip install opensmile (paket lain sudah tersedia).
+
+# --- komputasi numerik ---
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.3
+
+# --- machine learning ---
+scikit-learn==1.5.2
+joblib==1.4.2
+torch==2.5.1
+transformers==4.46.3
+
+# --- pengolahan sinyal suara ---
+librosa==0.10.2.post1
+numba==0.60.0
+soundfile==0.12.1
+opensmile==2.5.0
+pyarrow==18.1.0          # dependensi openSMILE (audformat); versi terbaru mewajibkan NumPy 2
+
+# --- visualisasi ---
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# --- utilitas & Jupyter ---
+tqdm==4.67.1
+psutil==6.1.0
+ipykernel==6.29.5

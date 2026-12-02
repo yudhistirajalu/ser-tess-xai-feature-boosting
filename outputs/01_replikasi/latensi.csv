@@ -1,0 +1,9 @@
+komponen,ms_per_sampel,sd_ms,n
+"ekstraksi set 1 (Praat, 56 fitur)",1346.8665299999734,320.12869689386775,30
+"ekstraksi set 2 (librosa + Praat, 15 fitur)",184.807853333344,115.21091210231087,30
+"ekstraksi set 3 (FFT + MFCC, 22 fitur)",55.961843333307115,7.634864651542307,30
+ekstraksi total (93 fitur),1587.6362266666245,,30
+"inferensi baseline (ET, 90 fitur), batch 280 sampel",0.05208678571437174,,280
+"inferensi baseline (ET, 90 fitur), 1 sampel",7.4241500001335226,0.8599550499150692,50
+"inferensi boosting (23 PCA + QDA), batch 280 sampel",0.13415642857158414,,280
+"inferensi boosting (23 PCA + QDA), 1 sampel",28.689750000012282,1.4615102190498872,50

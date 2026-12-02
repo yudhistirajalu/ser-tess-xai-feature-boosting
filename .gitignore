@@ -1,0 +1,20 @@
+# --- data & cache besar (bisa dibuat ulang) ---
+# audio TESS: unduh dengan scripts/download_tess.py (lisensi CC BY-NC 4.0)
+data/
+# cache log-Mel (103 MB) & embedding wav2vec 2.0 (56 MB): dibuat ulang oleh 02_pembanding.ipynb
+features/*.npy
+
+# --- environment lokal ---
+.venv*/
+__pycache__/
+.ipynb_checkpoints/
+
+# --- output uji cepat (SER_QUICK=1) ---
+outputs/*_quick/
+
+# --- PDF paper acuan (hak cipta Springer Nature) ---
+s10489-024-05536-5.pdf
+
+# --- file sementara ---
+*.part
+~$*
